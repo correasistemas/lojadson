@@ -1,0 +1,31 @@
+
+{
+  "id": "/?utm_source=pwa",
+  "background_color": "#FFFFFF",
+  "description": "Nome completo: Adison Rocha da Silva CPF: 74353691368 Nome completo: Adison Rocha da Silva  Cel: 16992330563 Data nasc: 22/04/1976 E-mail: adsonrochadasilva22@gmail.com CNPJ: 59.903.144.0001/09",
+  "dir": "ltr",
+  "lang": "pt-BR",
+  "display": "standalone",
+  "name": "Adison Rocha da Silva",
+  "orientation": "natural",
+  "scope": "/",
+  "short_name": "Adison Rocha da Silva",
+  "start_url": "/?utm_source=pwa",
+  "theme_color": "#C40000",
+  "categories": ["shopping", "business"],
+  "shortcuts": [
+    {
+      "name": "Meus Pedidos",
+      "short_name": "Pedidos",
+      "description": "Visualizar meus pedidos pedidos realizados",
+      "url": "https://www.telaparapintura.com.br/conta/pedido/listar"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://cdn.awsli.com.br/1836/1836746/favicon/icone-auo6522sxe.png",
+      "sizes": "any",
+      "purpose": "any"
+    }
+  ]
+}
